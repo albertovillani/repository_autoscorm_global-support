@@ -1,0 +1,85 @@
+name: Bug report
+description: Report a reproducible problem with the AutoSCORM paid plugin
+title: "[Bug]: "
+labels:
+  - bug
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for reporting this issue.
+        Please provide complete technical details so we can reproduce and fix it faster.
+
+  - type: input
+    id: plugin_version
+    attributes:
+      label: Plugin version
+      description: The exact AutoSCORM plugin version installed
+      placeholder: e.g. 1.3.2
+    validations:
+      required: true
+
+  - type: input
+    id: moodle_version
+    attributes:
+      label: Moodle version
+      description: Full Moodle version/build
+      placeholder: e.g. Moodle 4.4.1+ (Build: 20260520)
+    validations:
+      required: true
+
+  - type: input
+    id: php_version
+    attributes:
+      label: PHP version
+      description: Exact PHP version used by Moodle
+      placeholder: e.g. PHP 8.2.18
+    validations:
+      required: true
+
+  - type: textarea
+    id: steps_to_reproduce
+    attributes:
+      label: Steps to reproduce
+      description: List the exact steps in order
+      placeholder: |
+        1. Go to ...
+        2. Click ...
+        3. Observe ...
+    validations:
+      required: true
+
+  - type: textarea
+    id: expected_behavior
+    attributes:
+      label: Expected behavior
+      description: What should have happened
+    validations:
+      required: true
+
+  - type: textarea
+    id: actual_behavior
+    attributes:
+      label: Actual behavior
+      description: What happened instead
+    validations:
+      required: true
+
+  - type: textarea
+    id: logs_errors
+    attributes:
+      label: Error messages / logs
+      description: Include stack traces, logs, or screenshots if available
+      render: shell
+    validations:
+      required: false
+
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: Checklist
+      options:
+        - label: I searched existing issues and did not find a duplicate.
+          required: true
+        - label: I removed sensitive/private information from logs and screenshots.
+          required: true

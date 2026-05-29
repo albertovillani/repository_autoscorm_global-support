@@ -1,0 +1,61 @@
+name: Feature request
+description: Suggest an improvement for the AutoSCORM paid plugin
+title: "[Feature]: "
+labels:
+  - enhancement
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Please describe the feature with practical context.
+        Requests with clear use cases are easier to prioritize.
+
+  - type: textarea
+    id: problem
+    attributes:
+      label: Problem to solve
+      description: What limitation or pain point are you facing?
+      placeholder: Describe the current limitation...
+    validations:
+      required: true
+
+  - type: textarea
+    id: proposed_solution
+    attributes:
+      label: Proposed solution
+      description: What behavior or workflow would you like?
+      placeholder: Describe your ideal solution...
+    validations:
+      required: true
+
+  - type: textarea
+    id: alternatives
+    attributes:
+      label: Alternatives considered
+      description: Any workaround or alternative you tried
+    validations:
+      required: false
+
+  - type: input
+    id: plugin_version
+    attributes:
+      label: Current plugin version
+      placeholder: e.g. 1.3.2
+    validations:
+      required: false
+
+  - type: input
+    id: moodle_version
+    attributes:
+      label: Moodle version
+      placeholder: e.g. Moodle 4.4.x
+    validations:
+      required: false
+
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: Checklist
+      options:
+        - label: I searched existing issues and did not find a duplicate.
+          required: true
