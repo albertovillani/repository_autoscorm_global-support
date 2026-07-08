@@ -62,7 +62,7 @@ During installation, Moodle creates the role `Autoscorm users`.
 
 Edit this role and allow these capabilities:
 
-- `repository/autoscorm_pro:view`
+- `repository/autoscorm_personal_pro:view`
 - `repository/autoscorm_global:view`
 - `block/autoscorm:addinstance`
 - `block/autoscorm:myaddinstance`
